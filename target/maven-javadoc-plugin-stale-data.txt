@@ -1,0 +1,131 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+-classpath
+'/Users/houzhendong/.m2/repository/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar:/Users/houzhendong/.m2/repository/cn/hutool/hutool-core/5.8.22/hutool-core-5.8.22.jar:/Users/houzhendong/.m2/repository/commons-codec/commons-codec/1.13/commons-codec-1.13.jar:/Users/houzhendong/.m2/repository/com/squareup/okhttp3/okhttp/5.3.0/okhttp-5.3.0.jar:/Users/houzhendong/.m2/repository/org/jetbrains/kotlin/kotlin-stdlib/2.2.21/kotlin-stdlib-2.2.21.jar:/Users/houzhendong/.m2/repository/org/jetbrains/annotations/13.0/annotations-13.0.jar:/Users/houzhendong/.m2/repository/com/squareup/okio/okio-jvm/3.16.2/okio-jvm-3.16.2.jar:/Users/houzhendong/.m2/repository/com/squareup/okhttp3/logging-interceptor/5.3.0/logging-interceptor-5.3.0.jar:/Users/houzhendong/.m2/repository/com/squareup/okhttp3/okhttp-jvm/5.3.0/okhttp-jvm-5.3.0.jar:/Users/houzhendong/.m2/repository/org/apache/commons/commons-lang3/3.11/commons-lang3-3.11.jar:/Users/houzhendong/.m2/repository/org/apache/httpcomponents/httpasyncclient/4.1.5/httpasyncclient-4.1.5.jar:/Users/houzhendong/.m2/repository/org/apache/httpcomponents/httpcore/4.4.15/httpcore-4.4.15.jar:/Users/houzhendong/.m2/repository/org/apache/httpcomponents/httpcore-nio/4.4.15/httpcore-nio-4.4.15.jar:/Users/houzhendong/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/Users/houzhendong/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/Users/houzhendong/.m2/repository/net/jodah/expiringmap/0.5.8/expiringmap-0.5.8.jar:/Users/houzhendong/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.13.5/jackson-databind-2.13.5.jar:/Users/houzhendong/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.13.5/jackson-annotations-2.13.5.jar:/Users/houzhendong/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.15.2/jackson-core-2.15.2.jar:/Users/houzhendong/.m2/repository/com/google/code/gson/gson/2.9.0/gson-2.9.0.jar:/Users/houzhendong/.m2/repository/org/slf4j/slf4j-api/1.7.20/slf4j-api-1.7.20.jar:/Users/houzhendong/.m2/repository/io/netty/netty-all/4.2.7.Final/netty-all-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-buffer/4.2.7.Final/netty-buffer-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-codec-base/4.2.7.Final/netty-codec-base-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-codec/4.2.7.Final/netty-codec-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-codec-dns/4.2.7.Final/netty-codec-dns-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-codec-haproxy/4.2.7.Final/netty-codec-haproxy-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-codec-compression/4.2.7.Final/netty-codec-compression-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-codec-http/4.2.7.Final/netty-codec-http-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-codec-http2/4.2.7.Final/netty-codec-http2-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-codec-http3/4.2.7.Final/netty-codec-http3-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/org/jctools/jctools-core/4.0.5/jctools-core-4.0.5.jar:/Users/houzhendong/.m2/repository/io/netty/netty-transport-native-unix-common/4.2.7.Final/netty-transport-native-unix-common-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/org/bouncycastle/bcprov-jdk18on/1.80/bcprov-jdk18on-1.80.jar:/Users/houzhendong/.m2/repository/io/netty/netty-codec-memcache/4.2.7.Final/netty-codec-memcache-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-codec-mqtt/4.2.7.Final/netty-codec-mqtt-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-codec-redis/4.2.7.Final/netty-codec-redis-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-codec-smtp/4.2.7.Final/netty-codec-smtp-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-codec-socks/4.2.7.Final/netty-codec-socks-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-codec-stomp/4.2.7.Final/netty-codec-stomp-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-codec-xml/4.2.7.Final/netty-codec-xml-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-codec-protobuf/4.2.7.Final/netty-codec-protobuf-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-codec-marshalling/4.2.7.Final/netty-codec-marshalling-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-common/4.2.7.Final/netty-common-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-handler/4.2.7.Final/netty-handler-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-handler-proxy/4.2.7.Final/netty-handler-proxy-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-handler-ssl-ocsp/4.2.7.Final/netty-handler-ssl-ocsp-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-resolver/4.2.7.Final/netty-resolver-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-resolver-dns/4.2.7.Final/netty-resolver-dns-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-transport/4.2.7.Final/netty-transport-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-transport-rxtx/4.2.7.Final/netty-transport-rxtx-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-transport-sctp/4.2.7.Final/netty-transport-sctp-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-transport-udt/4.2.7.Final/netty-transport-udt-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-transport-classes-epoll/4.2.7.Final/netty-transport-classes-epoll-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-transport-classes-kqueue/4.2.7.Final/netty-transport-classes-kqueue-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-resolver-dns-classes-macos/4.2.7.Final/netty-resolver-dns-classes-macos-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-transport-classes-io_uring/4.2.7.Final/netty-transport-classes-io_uring-4.2.7.Final.jar:/Users/houzhendong/.m2/repository/io/netty/netty-codec-classes-quic/4.2.7.Final/netty-codec-classes-quic-4.2.7.Final.jar'
+-encoding
+'UTF-8'
+-protected
+-source
+'1.8'
+-sourcepath
+'/Users/houzhendong/AndroidStudioProjects/tencentcloud-speech-sdk-java/src/main/java:/Users/houzhendong/AndroidStudioProjects/tencentcloud-speech-sdk-java/target/generated-sources/annotations'
+-author
+-bottom
+'Copyright &#169; 2025. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'/Users/houzhendong/AndroidStudioProjects/tencentcloud-speech-sdk-java/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'tencentcloud-speech-sdk-java 1.0.54 API'
+-use
+-version
+-windowtitle
+'tencentcloud-speech-sdk-java 1.0.54 API'
+com.tencent.core.handler
+com.tencent.core.intercept
+com.tencent.core.utils
+com.tencent.core.model
+com.tencent.core.service
+com.tencent.core.help
+com.tencent.core.ws
+com.tencent.soe
+com.tencent.virtualnumber
+com.tencent.vc
+com.tencent.ttsv2
+com.tencent.asr.utils
+com.tencent.asr.constant
+com.tencent.asr.model
+com.tencent.asr.service
+com.tencent.tts.utils
+com.tencent.tts.model
+com.tencent.tts.service
+com.tencent.asrv2
+com.tencent
+/Users/houzhendong/.m2/repository/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar = 1758158541000
+/Users/houzhendong/.m2/repository/cn/hutool/hutool-core/5.8.22/hutool-core-5.8.22.jar = 1694611698000
+/Users/houzhendong/.m2/repository/commons-codec/commons-codec/1.13/commons-codec-1.13.jar = 1563636953000
+/Users/houzhendong/.m2/repository/com/squareup/okhttp3/okhttp/5.3.0/okhttp-5.3.0.jar = 1761860531000
+/Users/houzhendong/.m2/repository/org/jetbrains/kotlin/kotlin-stdlib/2.2.21/kotlin-stdlib-2.2.21.jar = 1761201305000
+/Users/houzhendong/.m2/repository/org/jetbrains/annotations/13.0/annotations-13.0.jar = 1387282242000
+/Users/houzhendong/.m2/repository/com/squareup/okio/okio-jvm/3.16.2/okio-jvm-3.16.2.jar = 1760457967000
+/Users/houzhendong/.m2/repository/com/squareup/okhttp3/logging-interceptor/5.3.0/logging-interceptor-5.3.0.jar = 1761860532000
+/Users/houzhendong/.m2/repository/com/squareup/okhttp3/okhttp-jvm/5.3.0/okhttp-jvm-5.3.0.jar = 1761860532000
+/Users/houzhendong/.m2/repository/org/apache/commons/commons-lang3/3.11/commons-lang3-3.11.jar = 1594560720000
+/Users/houzhendong/.m2/repository/org/apache/httpcomponents/httpasyncclient/4.1.5/httpasyncclient-4.1.5.jar = 1638998515000
+/Users/houzhendong/.m2/repository/org/apache/httpcomponents/httpcore/4.4.15/httpcore-4.4.15.jar = 1638520405000
+/Users/houzhendong/.m2/repository/org/apache/httpcomponents/httpcore-nio/4.4.15/httpcore-nio-4.4.15.jar = 1638520439000
+/Users/houzhendong/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar = 1601736460000
+/Users/houzhendong/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar = 1404583945000
+/Users/houzhendong/.m2/repository/net/jodah/expiringmap/0.5.8/expiringmap-0.5.8.jar = 1489978355000
+/Users/houzhendong/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.13.5/jackson-databind-2.13.5.jar = 1674434897000
+/Users/houzhendong/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.13.5/jackson-annotations-2.13.5.jar = 1674432253000
+/Users/houzhendong/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.15.2/jackson-core-2.15.2.jar = 1685485055000
+/Users/houzhendong/.m2/repository/com/google/code/gson/gson/2.9.0/gson-2.9.0.jar = 1644606880000
+/Users/houzhendong/.m2/repository/org/slf4j/slf4j-api/1.7.20/slf4j-api-1.7.20.jar = 1459264341000
+/Users/houzhendong/.m2/repository/io/netty/netty-all/4.2.7.Final/netty-all-4.2.7.Final.jar = 1760447436000
+/Users/houzhendong/.m2/repository/io/netty/netty-buffer/4.2.7.Final/netty-buffer-4.2.7.Final.jar = 1760447436000
+/Users/houzhendong/.m2/repository/io/netty/netty-codec-base/4.2.7.Final/netty-codec-base-4.2.7.Final.jar = 1760447437000
+/Users/houzhendong/.m2/repository/io/netty/netty-codec/4.2.7.Final/netty-codec-4.2.7.Final.jar = 1760447438000
+/Users/houzhendong/.m2/repository/io/netty/netty-codec-dns/4.2.7.Final/netty-codec-dns-4.2.7.Final.jar = 1760447436000
+/Users/houzhendong/.m2/repository/io/netty/netty-codec-haproxy/4.2.7.Final/netty-codec-haproxy-4.2.7.Final.jar = 1760447436000
+/Users/houzhendong/.m2/repository/io/netty/netty-codec-compression/4.2.7.Final/netty-codec-compression-4.2.7.Final.jar = 1760447436000
+/Users/houzhendong/.m2/repository/io/netty/netty-codec-http/4.2.7.Final/netty-codec-http-4.2.7.Final.jar = 1760447437000
+/Users/houzhendong/.m2/repository/io/netty/netty-codec-http2/4.2.7.Final/netty-codec-http2-4.2.7.Final.jar = 1760447438000
+/Users/houzhendong/.m2/repository/io/netty/netty-codec-http3/4.2.7.Final/netty-codec-http3-4.2.7.Final.jar = 1760447436000
+/Users/houzhendong/.m2/repository/org/jctools/jctools-core/4.0.5/jctools-core-4.0.5.jar = 1717253539000
+/Users/houzhendong/.m2/repository/io/netty/netty-transport-native-unix-common/4.2.7.Final/netty-transport-native-unix-common-4.2.7.Final.jar = 1760447437000
+/Users/houzhendong/.m2/repository/org/bouncycastle/bcprov-jdk18on/1.80/bcprov-jdk18on-1.80.jar = 1736884832000
+/Users/houzhendong/.m2/repository/io/netty/netty-codec-memcache/4.2.7.Final/netty-codec-memcache-4.2.7.Final.jar = 1760447436000
+/Users/houzhendong/.m2/repository/io/netty/netty-codec-mqtt/4.2.7.Final/netty-codec-mqtt-4.2.7.Final.jar = 1760447436000
+/Users/houzhendong/.m2/repository/io/netty/netty-codec-redis/4.2.7.Final/netty-codec-redis-4.2.7.Final.jar = 1760447437000
+/Users/houzhendong/.m2/repository/io/netty/netty-codec-smtp/4.2.7.Final/netty-codec-smtp-4.2.7.Final.jar = 1760447437000
+/Users/houzhendong/.m2/repository/io/netty/netty-codec-socks/4.2.7.Final/netty-codec-socks-4.2.7.Final.jar = 1760447437000
+/Users/houzhendong/.m2/repository/io/netty/netty-codec-stomp/4.2.7.Final/netty-codec-stomp-4.2.7.Final.jar = 1760447436000
+/Users/houzhendong/.m2/repository/io/netty/netty-codec-xml/4.2.7.Final/netty-codec-xml-4.2.7.Final.jar = 1760447436000
+/Users/houzhendong/.m2/repository/io/netty/netty-codec-protobuf/4.2.7.Final/netty-codec-protobuf-4.2.7.Final.jar = 1760447437000
+/Users/houzhendong/.m2/repository/io/netty/netty-codec-marshalling/4.2.7.Final/netty-codec-marshalling-4.2.7.Final.jar = 1760447437000
+/Users/houzhendong/.m2/repository/io/netty/netty-common/4.2.7.Final/netty-common-4.2.7.Final.jar = 1760447436000
+/Users/houzhendong/.m2/repository/io/netty/netty-handler/4.2.7.Final/netty-handler-4.2.7.Final.jar = 1760447437000
+/Users/houzhendong/.m2/repository/io/netty/netty-handler-proxy/4.2.7.Final/netty-handler-proxy-4.2.7.Final.jar = 1760447437000
+/Users/houzhendong/.m2/repository/io/netty/netty-handler-ssl-ocsp/4.2.7.Final/netty-handler-ssl-ocsp-4.2.7.Final.jar = 1760447437000
+/Users/houzhendong/.m2/repository/io/netty/netty-resolver/4.2.7.Final/netty-resolver-4.2.7.Final.jar = 1760447436000
+/Users/houzhendong/.m2/repository/io/netty/netty-resolver-dns/4.2.7.Final/netty-resolver-dns-4.2.7.Final.jar = 1760447438000
+/Users/houzhendong/.m2/repository/io/netty/netty-transport/4.2.7.Final/netty-transport-4.2.7.Final.jar = 1760447436000
+/Users/houzhendong/.m2/repository/io/netty/netty-transport-rxtx/4.2.7.Final/netty-transport-rxtx-4.2.7.Final.jar = 1760447437000
+/Users/houzhendong/.m2/repository/io/netty/netty-transport-sctp/4.2.7.Final/netty-transport-sctp-4.2.7.Final.jar = 1760447436000
+/Users/houzhendong/.m2/repository/io/netty/netty-transport-udt/4.2.7.Final/netty-transport-udt-4.2.7.Final.jar = 1760447437000
+/Users/houzhendong/.m2/repository/io/netty/netty-transport-classes-epoll/4.2.7.Final/netty-transport-classes-epoll-4.2.7.Final.jar = 1760447437000
+/Users/houzhendong/.m2/repository/io/netty/netty-transport-classes-kqueue/4.2.7.Final/netty-transport-classes-kqueue-4.2.7.Final.jar = 1760447436000
+/Users/houzhendong/.m2/repository/io/netty/netty-resolver-dns-classes-macos/4.2.7.Final/netty-resolver-dns-classes-macos-4.2.7.Final.jar = 1760447437000
+/Users/houzhendong/.m2/repository/io/netty/netty-transport-classes-io_uring/4.2.7.Final/netty-transport-classes-io_uring-4.2.7.Final.jar = 1760447438000
+/Users/houzhendong/.m2/repository/io/netty/netty-codec-classes-quic/4.2.7.Final/netty-codec-classes-quic-4.2.7.Final.jar = 1760447437000
+/Users/houzhendong/AndroidStudioProjects/tencentcloud-speech-sdk-java/src/main/java = 1762938387725
+/Users/houzhendong/AndroidStudioProjects/tencentcloud-speech-sdk-java/target/generated-sources/annotations = 1762940958376
+/Users/houzhendong/AndroidStudioProjects/tencentcloud-speech-sdk-java/target/reports/apidocs/constant-values.html = 1762940961306
+/Users/houzhendong/AndroidStudioProjects/tencentcloud-speech-sdk-java/target/reports/apidocs/tag-search-index.js = 1762940961431
+/Users/houzhendong/AndroidStudioProjects/tencentcloud-speech-sdk-java/target/reports/apidocs/overview-tree.html = 1762940961401
+/Users/houzhendong/AndroidStudioProjects/tencentcloud-speech-sdk-java/target/reports/apidocs/module-search-index.js = 1762940961429
+/Users/houzhendong/AndroidStudioProjects/tencentcloud-speech-sdk-java/target/reports/apidocs/index.html = 1762940961403
+/Users/houzhendong/AndroidStudioProjects/tencentcloud-speech-sdk-java/target/reports/apidocs/package-search-index.js = 1762940961429
+/Users/houzhendong/AndroidStudioProjects/tencentcloud-speech-sdk-java/target/reports/apidocs/link.svg = 1762940961458
+/Users/houzhendong/AndroidStudioProjects/tencentcloud-speech-sdk-java/target/reports/apidocs/serialized-form.html = 1762940961309
+/Users/houzhendong/AndroidStudioProjects/tencentcloud-speech-sdk-java/target/reports/apidocs/index-all.html = 1762940961455
+/Users/houzhendong/AndroidStudioProjects/tencentcloud-speech-sdk-java/target/reports/apidocs/allpackages-index.html = 1762940961429
+/Users/houzhendong/AndroidStudioProjects/tencentcloud-speech-sdk-java/target/reports/apidocs/deprecated-list.html = 1762940961403
+/Users/houzhendong/AndroidStudioProjects/tencentcloud-speech-sdk-java/target/reports/apidocs/member-search-index.js = 1762940961431
+/Users/houzhendong/AndroidStudioProjects/tencentcloud-speech-sdk-java/target/reports/apidocs/copy.svg = 1762940961458
+/Users/houzhendong/AndroidStudioProjects/tencentcloud-speech-sdk-java/target/reports/apidocs/script.js = 1762940961458
+/Users/houzhendong/AndroidStudioProjects/tencentcloud-speech-sdk-java/target/reports/apidocs/stylesheet.css = 1762940961457
+/Users/houzhendong/AndroidStudioProjects/tencentcloud-speech-sdk-java/target/reports/apidocs/search-page.js = 1762940961461
+/Users/houzhendong/AndroidStudioProjects/tencentcloud-speech-sdk-java/target/reports/apidocs/overview-summary.html = 1762940961456
+/Users/houzhendong/AndroidStudioProjects/tencentcloud-speech-sdk-java/target/reports/apidocs/help-doc.html = 1762940961457
+/Users/houzhendong/AndroidStudioProjects/tencentcloud-speech-sdk-java/target/reports/apidocs/element-list = 1762940961280
+/Users/houzhendong/AndroidStudioProjects/tencentcloud-speech-sdk-java/target/reports/apidocs/search.html = 1762940961455
+/Users/houzhendong/AndroidStudioProjects/tencentcloud-speech-sdk-java/target/reports/apidocs/allclasses-index.html = 1762940961428
+/Users/houzhendong/AndroidStudioProjects/tencentcloud-speech-sdk-java/target/reports/apidocs/type-search-index.js = 1762940961429
+/Users/houzhendong/AndroidStudioProjects/tencentcloud-speech-sdk-java/target/reports/apidocs/search.js = 1762940961459

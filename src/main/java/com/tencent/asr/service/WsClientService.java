@@ -1,5 +1,7 @@
 package com.tencent.asr.service;
 
+import static okhttp3.internal._UtilJvmKt.threadFactory;
+
 import com.tencent.asr.constant.AsrConstant;
 import com.tencent.asr.model.SpeechWebsocketConfig;
 import com.tencent.core.model.GlobalConfig;
@@ -17,7 +19,6 @@ import okhttp3.OkHttpClient;
 import okhttp3.Request;
 import okhttp3.WebSocket;
 import okhttp3.WebSocketListener;
-import okhttp3.internal.Util;
 import okhttp3.logging.HttpLoggingInterceptor;
 import org.apache.commons.lang3.StringUtils;
 
@@ -44,7 +45,7 @@ public class WsClientService {
         if (config.getExecutorService() == null) {
             treadPool = new ThreadPoolExecutor(config.getWsMaxRequests(),
                     Integer.MAX_VALUE, 60, TimeUnit.SECONDS,
-                    new SynchronousQueue<Runnable>(), Util.threadFactory("OkHttp Dispatcher", false));
+                    new SynchronousQueue<Runnable>(), threadFactory("OkHttp Dispatcher", false));
         }
 
         OkHttpClient.Builder okHttpBuilder = new OkHttpClient.Builder();

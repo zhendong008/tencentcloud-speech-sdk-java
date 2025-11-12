@@ -1,5 +1,7 @@
 package com.tencent.tts.model;
 
+import static okhttp3.internal._UtilJvmKt.threadFactory;
+
 import com.tencent.core.model.GlobalConfig;
 
 import java.util.concurrent.ExecutorService;
@@ -10,7 +12,6 @@ import java.util.concurrent.TimeUnit;
 import okhttp3.ConnectionPool;
 import okhttp3.Dispatcher;
 import okhttp3.OkHttpClient;
-import okhttp3.internal.Util;
 import okhttp3.logging.HttpLoggingInterceptor;
 
 public class SpeechWsSynthesisServerConfig {
@@ -147,7 +148,7 @@ public class SpeechWsSynthesisServerConfig {
      * @return
      */
     public OkHttpClient initOkHttp() {
-        ExecutorService treadPool = treadPool = new ThreadPoolExecutor(10, Integer.MAX_VALUE, 60, TimeUnit.SECONDS, new SynchronousQueue<Runnable>(), Util.threadFactory("OkHttp Dispatcher", false));
+        ExecutorService treadPool = treadPool = new ThreadPoolExecutor(10, Integer.MAX_VALUE, 60, TimeUnit.SECONDS, new SynchronousQueue<Runnable>(), threadFactory("OkHttp Dispatcher", false));
         OkHttpClient.Builder okHttpBuilder = new OkHttpClient.Builder();
         okHttpBuilder.dispatcher(new Dispatcher(treadPool)).connectionPool(new ConnectionPool(600, 300000, TimeUnit.MILLISECONDS)).writeTimeout(60000, TimeUnit.MILLISECONDS).readTimeout(60000, TimeUnit.MILLISECONDS).connectTimeout(this.connectTime, TimeUnit.MILLISECONDS).retryOnConnectionFailure(true);
         if (GlobalConfig.ifLog) {

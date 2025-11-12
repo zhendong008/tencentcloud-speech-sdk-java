@@ -1,5 +1,7 @@
 package com.tencent.asr.model;
 
+import static okhttp3.internal._UtilJvmKt.threadFactory;
+
 import com.tencent.core.model.GlobalConfig;
 import java.net.InetSocketAddress;
 import java.net.Proxy;
@@ -11,7 +13,6 @@ import java.util.concurrent.TimeUnit;
 import okhttp3.ConnectionPool;
 import okhttp3.Dispatcher;
 import okhttp3.OkHttpClient;
-import okhttp3.internal.Util;
 import okhttp3.logging.HttpLoggingInterceptor;
 
 /**
@@ -227,7 +228,7 @@ public class VirtualNumberServerConfig {
     public OkHttpClient initOkHttp() {
         ExecutorService treadPool = treadPool = new ThreadPoolExecutor(10,
                 Integer.MAX_VALUE, 60, TimeUnit.SECONDS,
-                new SynchronousQueue<Runnable>(), Util.threadFactory("OkHttp Dispatcher", false));
+                new SynchronousQueue<Runnable>(), threadFactory("OkHttp Dispatcher", false));
         OkHttpClient.Builder okHttpBuilder = new OkHttpClient.Builder();
         okHttpBuilder.dispatcher(new Dispatcher(treadPool))
                 .connectionPool(new ConnectionPool(maxIdlConnections,
